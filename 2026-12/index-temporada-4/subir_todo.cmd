@@ -18,7 +18,7 @@ if not exist "imagenes" mkdir "imagenes"
 echo [1/4] Descargando o reparando imagenes ^(minimo 15 KB para evitar errores^)...
 call :descargar_si_malo "imagenes\01-index-iii-touma.jpg" "https://resize.cdn.otakumode.com/ex/680.954/u/149e9055796c496e979544a26b02b2ad.jpg"
 call :descargar_si_malo "imagenes\02-touma-mikoto.jpg" "https://www.animenewsnetwork.com/thumbnails/crop1200x630gGB/cms/feature/140287/touma6.jpg"
-call :descargar_si_malo "imagenes\03-index-new-testament-vol1.jpg" "https://images.yenpress.com/imgs/9781975388430.jpg?w=408&h=612&type=books&s=3beac0fb58d37fb357bead2f1aae1730"
+call :descargar_si_malo "imagenes\03-index-new-testament-vol1.jpg" "https://pictures.abebooks.com/isbn/9784048916042-us.jpg"
 
 echo.
 echo [2/4] Verificando tamano de las imagenes:

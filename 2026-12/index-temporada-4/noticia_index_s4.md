@@ -14,11 +14,11 @@ obra: "Toaru Majutsu no Index (A Certain Magical Index)"
 estado_anime_principal: "Sin cuarta temporada ni adaptación de New Testament anunciada"
 imagenes:
   - archivo: "imagenes/01-index-iii-touma.jpg"
-    alt: "Touma Kamijou, Index, Mikoto Misaka y Accelerator en la imagen promocional de A Certain Magical Index III"
+    alt: "Visual promocional del arco de Rusia de A Certain Magical Index III con Touma Kamijou, Accelerator y Hamazura"
   - archivo: "imagenes/02-touma-mikoto.jpg"
     alt: "Touma Kamijou junto a Mikoto Misaka en una escena del anime"
   - archivo: "imagenes/03-index-new-testament-vol1.jpg"
-    alt: "Portada del primer volumen de la novela ligera A Certain Magical Index: New Testament"
+    alt: "Portada del volumen 7 de la novela ligera A Certain Magical Index: New Testament"
 videos:
   - tipo: "teaser oficial"
     titulo: "とある魔術の禁書目録ⅢティザーPV / A Certain Magical Index 3 Teaser trailer"
@@ -36,7 +36,7 @@ fuentes:
 
 *Con el cierre del anime de ITEM y el anuncio de Railgun F en diciembre de 2026, la pregunta se repite entre los fans: ¿por qué los spin-offs avanzan mientras Touma Kamijou sigue esperando su regreso?*
 
-![Touma Kamijou y elenco de Index III](imagenes/01-index-iii-touma.jpg)
+![Visual del arco de Rusia de Index III](imagenes/01-index-iii-touma.jpg)
 
 Si sigues el universo *Toaru* desde hace tiempo, la escena resulta un poco irónica. El 25 de diciembre de 2026, justo al terminar el último episodio del spin-off *A Certain Dark Item*, se presentó el título oficial y el primer teaser de *A Certain Scientific Railgun F*, la cuarta temporada de Mikoto Misaka. La franquicia está más viva que nunca en televisión, pero hay un ausente evidente que lleva casi ocho años en pausa: **Touma Kamijou y la serie principal, *Toaru Majutsu no Index***.
 
@@ -72,7 +72,7 @@ Para recordar cómo sonó el último regreso televisivo de Touma, el teaser ofic
 - **Más spin-offs en fila:** además de *Railgun*, *Accelerator* y *ITEM*, existen mangas como *Astral Buddy*, *Dark Matter* y *Mental Out* que mantienen vivo el lado científico de Academy City.
 - **El salto pendiente:** *New Testament* es la parte donde Touma, Accelerator y Hamazura se cruzan con amenazas de escala mundial, un salto enorme respecto a lo que se vio hasta *Index III*.
 
-![Portada de New Testament Vol. 1](imagenes/03-index-new-testament-vol1.jpg)
+![Portada de New Testament Vol. 7](imagenes/03-index-new-testament-vol1.jpg)
 
 ## ¿Hay esperanza de ver volver a Touma?
 
