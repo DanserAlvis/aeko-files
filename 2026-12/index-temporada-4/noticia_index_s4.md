@@ -17,8 +17,8 @@ imagenes:
     alt: "Visual promocional del arco de Rusia de A Certain Magical Index III con Touma Kamijou, Accelerator y Hamazura"
   - archivo: "imagenes/02-touma-mikoto.jpg"
     alt: "Touma Kamijou junto a Mikoto Misaka en una escena del anime"
-  - archivo: "imagenes/03-index-new-testament-vol1.jpg"
-    alt: "Portada del volumen 7 de la novela ligera A Certain Magical Index: New Testament"
+  - archivo: "imagenes/03-index-new-testament-fans.png"
+    alt: "Escena de Academy City en A Certain Magical Index III"
 videos:
   - tipo: "teaser oficial"
     titulo: "とある魔術の禁書目録ⅢティザーPV / A Certain Magical Index 3 Teaser trailer"
@@ -72,7 +72,7 @@ Para recordar cómo sonó el último regreso televisivo de Touma, el teaser ofic
 - **Más spin-offs en fila:** además de *Railgun*, *Accelerator* y *ITEM*, existen mangas como *Astral Buddy*, *Dark Matter* y *Mental Out* que mantienen vivo el lado científico de Academy City.
 - **El salto pendiente:** *New Testament* es la parte donde Touma, Accelerator y Hamazura se cruzan con amenazas de escala mundial, un salto enorme respecto a lo que se vio hasta *Index III*.
 
-![Portada de New Testament Vol. 7](imagenes/03-index-new-testament-vol1.jpg)
+![Escena de A Certain Magical Index III](imagenes/03-index-new-testament-fans.png)
 
 ## ¿Hay esperanza de ver volver a Touma?
 

@@ -18,11 +18,11 @@ if not exist "imagenes" mkdir "imagenes"
 echo [1/4] Descargando o reparando imagenes ^(minimo 15 KB para evitar errores^)...
 call :descargar_si_malo "imagenes\01-index-iii-touma.jpg" "https://resize.cdn.otakumode.com/ex/680.954/u/149e9055796c496e979544a26b02b2ad.jpg"
 call :descargar_si_malo "imagenes\02-touma-mikoto.jpg" "https://www.animenewsnetwork.com/thumbnails/crop1200x630gGB/cms/feature/140287/touma6.jpg"
-call :descargar_si_malo "imagenes\03-index-new-testament-vol1.jpg" "https://pictures.abebooks.com/isbn/9784048916042-us.jpg"
+call :descargar_si_malo "imagenes\03-index-new-testament-fans.png" "https://noisypixel.net/wp-content/uploads/2023/05/index3.png"
 
 echo.
 echo [2/4] Verificando tamano de las imagenes:
-for %%F in ("imagenes\01-index-iii-touma.jpg" "imagenes\02-touma-mikoto.jpg" "imagenes\03-index-new-testament-vol1.jpg") do (
+for %%F in ("imagenes\01-index-iii-touma.jpg" "imagenes\02-touma-mikoto.jpg" "imagenes\03-index-new-testament-fans.png") do (
     if exist "%%~F" (
         if %%~zF LSS 15000 (
             echo   - %%~nxF : %%~zF bytes  [REVISAR - MUY PEQUENO]
