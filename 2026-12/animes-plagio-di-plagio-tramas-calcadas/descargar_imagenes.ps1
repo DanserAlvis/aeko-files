@@ -7,7 +7,7 @@ if (-not (Test-Path $imgDir)) {
 $targets = @(
     @{
         Name = "01-asterisk-chivalry-comparacion.jpg"
-        Page = "https://honeysanime.com/deja-vu-the-asterisk-war-and-chivalry-of-a-failed-knight-are-too-similar/"
+        Page = "https://www.youtube.com/watch?v=EYZjqt6SCX8"
     },
     @{
         Name = "02-chivalry-ann.jpg"
@@ -15,7 +15,7 @@ $targets = @(
     },
     @{
         Name = "03-parasyte-tokyo-ghoul.jpg"
-        Page = "https://honeysanime.com/6-manga-like-kiseijuu-recommendations/"
+        Page = "https://www.youtube.com/watch?v=PBYmd3Q5kN4"
     },
     @{
         Name = "04-tbate-mushoku-tensei.jpg"
@@ -23,7 +23,7 @@ $targets = @(
     },
     @{
         Name = "05-orange-ao-haru-ride.jpg"
-        Page = "https://discover.hubpages.com/entertainment/animes-like-orange"
+        Page = "https://www.youtube.com/watch?v=igHQ3Y6tpaI"
     },
     @{
         Name = "06-sao-hack-sign.jpg"
