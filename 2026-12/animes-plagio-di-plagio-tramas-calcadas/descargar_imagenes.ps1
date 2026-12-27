@@ -6,36 +6,44 @@ if (-not (Test-Path $imgDir)) {
 
 $targets = @(
     @{
-        Name = "01-asterisk-chivalry-comparacion.jpg"
-        Page = "https://www.youtube.com/watch?v=EYZjqt6SCX8"
+        Name  = "01-asterisk-chivalry-comparacion.jpg"
+        Page  = "https://www.animenewsnetwork.com/preview-guide/2015/fall/the-asterisk-war/.93508"
+        Force = $true
     },
     @{
-        Name = "02-chivalry-ann.jpg"
-        Page = "https://www.animenewsnetwork.com/preview-guide/2015/fall/chivalry-of-a-failed-knight/.93759"
+        Name  = "02-chivalry-ann.jpg"
+        Page  = "https://www.animenewsnetwork.com/preview-guide/2015/fall/chivalry-of-a-failed-knight/.93759"
+        Force = $false
     },
     @{
-        Name = "03-parasyte-tokyo-ghoul.jpg"
-        Page = "https://www.youtube.com/watch?v=PBYmd3Q5kN4"
+        Name  = "03-parasyte-tokyo-ghoul.jpg"
+        Page  = "https://www.youtube.com/watch?v=PBYmd3Q5kN4"
+        Force = $false
     },
     @{
-        Name = "04-tbate-mushoku-tensei.jpg"
-        Page = "https://www.animesenpai.net/6-ways-the-beginning-after-the-end-is-different-from-mushoku-tensei-and-5-ways-theyre-similar/"
+        Name  = "04-tbate-mushoku-tensei.jpg"
+        Page  = "https://www.animesenpai.net/6-ways-the-beginning-after-the-end-is-different-from-mushoku-tensei-and-5-ways-theyre-similar/"
+        Force = $false
     },
     @{
-        Name = "05-orange-ao-haru-ride.jpg"
-        Page = "https://www.youtube.com/watch?v=igHQ3Y6tpaI"
+        Name  = "05-orange-ao-haru-ride.jpg"
+        Page  = "https://www.animenewsnetwork.com/news/2016-05-24/new-orange-anime-visuals-showcase-scenery/.102443"
+        Force = $true
     },
     @{
-        Name = "06-sao-hack-sign.jpg"
-        Page = "https://automaton-media.com/en/news/hack-is-hack-and-sao-is-sao-looking-back-on-what-the-creators-of-both-series-had-to-say-about-years-of-copycat-accusations/"
+        Name  = "06-sao-hack-sign.jpg"
+        Page  = "https://automaton-media.com/en/news/hack-is-hack-and-sao-is-sao-looking-back-on-what-the-creators-of-both-series-had-to-say-about-years-of-copycat-accusations/"
+        Force = $false
     },
     @{
-        Name = "07-black-clover-naruto.jpg"
-        Page = "https://comicbook.com/anime/feature/black-clover-quietly-solves-narutos-biggest-ending-problem/"
+        Name  = "07-black-clover-naruto.jpg"
+        Page  = "https://comicbook.com/anime/feature/black-clover-quietly-solves-narutos-biggest-ending-problem/"
+        Force = $false
     },
     @{
-        Name = "08-franxx-evangelion.jpg"
-        Page = "https://www.youtube.com/watch?v=m8jaSWK0zkk"
+        Name  = "08-franxx-evangelion.jpg"
+        Page  = "https://www.youtube.com/watch?v=m8jaSWK0zkk"
+        Force = $false
     }
 )
 
@@ -44,12 +52,16 @@ $ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like
 foreach ($t in $targets) {
     $outFile = Join-Path $imgDir $t.Name
     if (Test-Path $outFile) {
-        $existingSize = (Get-Item $outFile).Length
-        if ($existingSize -ge 15000) {
-            Write-Host "  [OK] Ya existe ($existingSize bytes): $($t.Name)" -ForegroundColor Green
-            continue
-        } else {
+        if ($t.Force) {
             Remove-Item $outFile -Force
+        } else {
+            $existingSize = (Get-Item $outFile).Length
+            if ($existingSize -ge 15000) {
+                Write-Host "  [OK] Ya existe ($existingSize bytes): $($t.Name)" -ForegroundColor Green
+                continue
+            } else {
+                Remove-Item $outFile -Force
+            }
         }
     }
 
