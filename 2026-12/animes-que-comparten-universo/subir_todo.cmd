@@ -34,7 +34,7 @@ echo.
 
 echo [3/3] Subiendo esta noticia a GitHub...
 git add "2026-12/animes-que-comparten-universo"
-git commit -m "Especial: 12 universos compartidos del anime"
+git commit -m "Especial: 13 universos compartidos del anime"
 git push -u origin main
 if errorlevel 1 (
   echo.

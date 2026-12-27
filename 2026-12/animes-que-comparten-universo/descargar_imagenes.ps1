@@ -16,14 +16,59 @@ $targets = @(
         Force = $false
     },
     @{
-        Name  = "03-steins-gate-sciadv.jpg"
-        Page  = "https://www.animenewsnetwork.com/feature/2026-10-21/steins-gate-and-beyond-the-complete-science-adventure-series-anime-timeline/.240948"
-        Force = $false
+        Name  = "03-paradise-kiss-yazawa.jpg"
+        Page  = "https://www.animenewsnetwork.com/review/paradise-kiss-collection"
+        Force = $true
     },
     @{
-        Name  = "04-robotics-notes-steins-gate.jpg"
-        Page  = "https://www.animenewsnetwork.com/news/2018-08-01/robotics-notes-dash-sequel-game-slated-for-november-release-for-ps4-switch/.134938"
-        Force = $false
+        Name  = "04-durarara-baccano.jpg"
+        Page  = "https://www.youtube.com/watch?v=v8cqCapgcaQ"
+        Force = $true
+    },
+    @{
+        Name  = "05-steins-gate-sciadv.jpg"
+        Page  = "https://www.animenewsnetwork.com/feature/2026-10-21/steins-gate-and-beyond-the-complete-science-adventure-series-anime-timeline/.240948"
+        Force = $true
+    },
+    @{
+        Name  = "06-clamp-tsubasa.jpg"
+        Page  = "https://www.youtube.com/watch?v=azDUiqIxYwA"
+        Force = $true
+    },
+    @{
+        Name  = "07-dragon-ball-arale.jpg"
+        Page  = "https://www.animenewsnetwork.com/news/2016-11-22/dr-slump-character-arale-returns-to-dragon-ball-super/.109070"
+        Force = $true
+    },
+    @{
+        Name  = "08-toaru-railgun-index.jpg"
+        Page  = "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230"
+        Force = $true
+    },
+    @{
+        Name  = "09-nasuverso-fate.jpg"
+        Page  = "https://www.animenewsnetwork.com/feature/2024-12-18/fate-anime-where-to-start-and-what-worth-watching/.214626"
+        Force = $true
+    },
+    @{
+        Name  = "10-carole-tuesday-watanabe.jpg"
+        Page  = "https://www.animenewsnetwork.com/news/2019-04-12/carole-and-tuesday-anime-streams-3rd-behind-the-scenes-video/.145607"
+        Force = $true
+    },
+    @{
+        Name  = "11-death-parade-death-note.jpg"
+        Page  = "https://www.youtube.com/watch?v=YBcjwA-dX18"
+        Force = $true
+    },
+    @{
+        Name  = "12-weathering-with-you-shinkai.jpg"
+        Page  = "https://www.youtube.com/watch?v=Q6iK6DjV_iE"
+        Force = $true
+    },
+    @{
+        Name  = "13-fairy-tail-mashima-heros.jpg"
+        Page  = "https://www.animenewsnetwork.com/news/2019-09-11/hiro-mashima-launches-heros-manga-mini-series-in-october/.150973"
+        Force = $true
     }
 )
 
