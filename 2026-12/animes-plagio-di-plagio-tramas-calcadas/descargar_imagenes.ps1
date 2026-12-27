@@ -7,7 +7,7 @@ if (-not (Test-Path $imgDir)) {
 $targets = @(
     @{
         Name  = "01-asterisk-chivalry-comparacion.jpg"
-        Page  = "https://www.animenewsnetwork.com/preview-guide/2015/fall/the-asterisk-war/.93508"
+        Page  = "https://www.youtube.com/watch?v=oiLnJI7cTbk"
         Force = $true
     },
     @{
@@ -28,7 +28,7 @@ $targets = @(
     @{
         Name  = "05-orange-ao-haru-ride.jpg"
         Page  = "https://www.animenewsnetwork.com/news/2016-05-24/new-orange-anime-visuals-showcase-scenery/.102443"
-        Force = $true
+        Force = $false
     },
     @{
         Name  = "06-sao-hack-sign.jpg"
@@ -44,6 +44,11 @@ $targets = @(
         Name  = "08-franxx-evangelion.jpg"
         Page  = "https://www.youtube.com/watch?v=m8jaSWK0zkk"
         Force = $false
+    },
+    @{
+        Name  = "09-may-i-ask-villainess.jpg"
+        Page  = "https://www.youtube.com/watch?v=U75Y7FX78WA"
+        Force = $true
     }
 )
 
