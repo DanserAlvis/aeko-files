@@ -35,12 +35,18 @@ foreach ($t in $targets) {
 
     Write-Host "  Descargando $($t.Name)..."
     try {
-        $html = curl.exe -sL --max-time 25 -A $ua $t.Page
+        $lines = curl.exe -sL --max-time 25 -A $ua $t.Page
+        $html = ($lines -join "`n")
+
         $imgUrl = $null
-        if ($html -match '<meta[^>]+property=["'']og:image["''][^>]+content=["'']([^"'']+)["'']') {
-            $imgUrl = $matches[1]
-        } elseif ($html -match '<meta[^>]+content=["'']([^"'']+)["''][^>]+property=["'']og:image["'']') {
-            $imgUrl = $matches[1]
+        $m1 = [regex]::Match($html, '<meta[^>]+property=["'']og:image["''][^>]+content=["'']([^"'']+)["'']', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+        if ($m1.Success) {
+            $imgUrl = $m1.Groups[1].Value
+        } else {
+            $m2 = [regex]::Match($html, '<meta[^>]+content=["'']([^"'']+)["''][^>]+property=["'']og:image["'']', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+            if ($m2.Success) {
+                $imgUrl = $m2.Groups[1].Value
+            }
         }
 
         if (-not $imgUrl) {
