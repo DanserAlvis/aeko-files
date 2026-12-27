@@ -5,7 +5,7 @@ if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir -Force | Ou
 $ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 
 $items = @(
-    @{ file = "01-secret-saint-crunchyroll.jpg"; page = "https://www.crunchyroll.com/news/latest/2026/12/26/a-tale-of-the-secret-saint-season-2-anime-announced" },
+    @{ file = "01-secret-saint-crunchyroll.jpg"; page = "https://animetv-jp.net/a-tale-of-the-secret-saint-anime-confirms-season-2/" },
     @{ file = "02-secret-saint-animecorner.jpg"; page = "https://animecorner.me/a-tale-of-the-secret-saint-season-2-announced/" },
     @{ file = "03-secret-saint-ann.jpg";         page = "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238" }
 )
