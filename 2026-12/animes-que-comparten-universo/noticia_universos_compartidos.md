@@ -24,7 +24,7 @@ fuentes:
   - "https://www.animenewsnetwork.com/news/2016-11-22/dr-slump-character-arale-returns-to-dragon-ball-super/.109070"
   - "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230"
   - "https://www.animenewsnetwork.com/feature/2024-12-18/fate-anime-where-to-start-and-what-worth-watching/.214626"
-  - "https://www.animenewsnetwork.com/news/2019-04-12/carole-and-tuesday-anime-streams-3rd-behind-the-scenes-video/.145607"
+  - "https://www.animenewsnetwork.com/this-week-in-anime/2019-09-05/.150741"
   - "https://www.animenewsnetwork.com/review/death-parade/.86639"
   - "https://www.youtube.com/watch?v=Q6iK6DjV_iE"
   - "https://www.animenewsnetwork.com/news/2019-09-11/hiro-mashima-launches-heros-manga-mini-series-in-october/.150973"

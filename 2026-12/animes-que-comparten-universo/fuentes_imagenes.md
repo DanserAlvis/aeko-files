@@ -21,7 +21,7 @@ Todas las imágenes se obtienen vía `og:image` oficial o miniatura de tráiler 
 9. `09-nasuverso-fate.jpg` — Nasuverso (*Fate*, *Tsukihime*, *Kara no Kyoukai*)
    - Fuente: https://www.animenewsnetwork.com/feature/2024-12-18/fate-anime-where-to-start-and-what-worth-watching/.214626
 10. `10-carole-tuesday-watanabe.jpg` — Shinichirō Watanabe (*Carole & Tuesday* / *Cowboy Bebop*)
-    - Fuente: https://www.animenewsnetwork.com/news/2019-04-12/carole-and-tuesday-anime-streams-3rd-behind-the-scenes-video/.145607
+    - Fuente: https://www.animenewsnetwork.com/this-week-in-anime/2019-09-05/.150741
 11. `11-death-parade-death-note.jpg` — Death Parade & Death Note
     - Fuente: https://www.animenewsnetwork.com/review/death-parade/.86639
 12. `12-weathering-with-you-shinkai.jpg` — Makoto Shinkai (*Weathering With You* / *Your Name*, tráiler oficial `@GKIDStv`)

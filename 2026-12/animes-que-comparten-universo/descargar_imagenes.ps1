@@ -18,7 +18,7 @@ $targets = @(
     @{
         Name  = "03-paradise-kiss-yazawa.jpg"
         Page  = "https://www.animenewsnetwork.com/news/2021-01-27/sentai-licenses-nana-tv-anime/.168862"
-        Force = $true
+        Force = $false
     },
     @{
         Name  = "04-durarara-baccano.jpg"
@@ -33,7 +33,7 @@ $targets = @(
     @{
         Name  = "06-clamp-tsubasa.jpg"
         Page  = "https://www.animenewsnetwork.com/news/2026-06-14/clamp-xxxholic-rei-manga-teases-plan-for-final-battle/.238508"
-        Force = $true
+        Force = $false
     },
     @{
         Name  = "07-dragon-ball-arale.jpg"
@@ -52,13 +52,13 @@ $targets = @(
     },
     @{
         Name  = "10-carole-tuesday-watanabe.jpg"
-        Page  = "https://www.animenewsnetwork.com/news/2019-04-12/carole-and-tuesday-anime-streams-3rd-behind-the-scenes-video/.145607"
-        Force = $false
+        Page  = "https://www.animenewsnetwork.com/this-week-in-anime/2019-09-05/.150741"
+        Force = $true
     },
     @{
         Name  = "11-death-parade-death-note.jpg"
         Page  = "https://www.animenewsnetwork.com/review/death-parade/.86639"
-        Force = $true
+        Force = $false
     },
     @{
         Name  = "12-weathering-with-you-shinkai.jpg"
