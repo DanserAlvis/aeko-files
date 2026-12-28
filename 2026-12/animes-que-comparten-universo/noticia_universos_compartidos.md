@@ -1,6 +1,6 @@
 ---
-titulo: "13 universos compartidos del anime que conectan series que no esperabas"
-titulo_redes: "De Fire Force y Soul Eater hasta Bleach, Fairy Tail, Nana y Steins;Gate: guía de los animes que comparten universo"
+titulo: "16 universos compartidos del anime que conectan series que no esperabas"
+titulo_redes: "De Fire Force y Soul Eater hasta Kaguya-sama, Majikoi y KimiAru: animes que comparten universo"
 fecha: "2026-12-27"
 categoria: "Especial"
 etiquetas:
@@ -13,6 +13,9 @@ etiquetas:
   - Nana
   - Steins;Gate
   - CLAMP
+  - Princess Lover
+descripcion_busqueda: "De Fire Force y Soul Eater hasta Kaguya-sama, KimiAru y Majikoi: 16 universos compartidos del anime, más el caso de Princess Lover!."
+imagen_principal: "01-fire-force-soul-eater.jpg"
 carpeta_imagenes: "imagenes/"
 fuentes:
   - "https://animeleko.com/en/fire-force-and-soul-eater-are-the-same-universe/"
@@ -30,11 +33,11 @@ fuentes:
   - "https://www.animenewsnetwork.com/news/2019-09-11/hiro-mashima-launches-heros-manga-mini-series-in-october/.150973"
 ---
 
-# 13 universos compartidos del anime que conectan series que no esperabas
+# 16 universos compartidos del anime que conectan series que no esperabas
 
 **Fecha de publicación:** 27 de diciembre de 2026
 
-A veces creemos que dos animes no tienen nada que ver… hasta que aparece una luna con sonrisa macabra, un personaje que cruza de serie o una sucursal secreta en Londres. Reunimos **13 conexiones y universos compartidos del anime** —separando lo que es **canon oficial** de los cameos o cruces especiales— para descubrir cuántas historias viven bajo el mismo techo.
+A veces creemos que dos animes no tienen nada que ver… hasta que aparece una luna con sonrisa macabra, un personaje que cruza de serie o una sucursal secreta en Londres. Reunimos **16 conexiones y universos compartidos del anime** —separando lo que es **canon oficial** de los cameos, diseños reutilizados o cruces especiales— para descubrir cuántas historias viven bajo el mismo techo.
 
 ## 1. Fire Force y Soul Eater (el giro más loco de Atsushi Ohkubo)
 
@@ -86,7 +89,7 @@ Aquí la gracia es la perspectiva simultánea. **A Certain Magical Index**, **A 
 
 ## 9. El Nasuverso: Fate, Tsukihime y Kara no Kyoukai
 
-Creado por Kinoko Nasu y Type-Moon, este conjunto de obras comparte reglas mágicas, conceptos metafísicos (como la Raíz) y organizaciones como la Asociación de Magos. Aunque varias series viven en líneas temporales paralelas, todo forma parte del mismo gran ecosistema narrativo.
+Creado por Kinoko Nasu y Type-Moon, este conjunto de obras comparte reglas mágicas, conceptos metafísicos (como la Raíz) y organizaciones como la Asociación de Magos. Aunque varias series viven en líneas temporales paralelas, todo forma parte del mismo gran ecosistema narrativo. Como dato histórico curioso que sorprende a quienes solo han visto el anime: la franquicia *Fate* nació originalmente como un **eroge (novela visual para adultos 18+)** en PC el **30 de enero de 2004**, con escenas explícitas incluidas porque en aquella época se consideraba difícil vender una novela visual sin contenido adulto. Años después, la edición **`Fate/stay night: Réalta Nua`** (PS2, 2007) —base de *Fate/stay night REMASTERED* (Switch/PC, agosto de 2024)— eliminó por completo esas escenas y las reemplazó por secuencias aptas para todo público.
 
 ![Franquicia Fate dentro del Nasuverso](imagenes/09-nasuverso-fate.jpg)
 
@@ -114,6 +117,30 @@ Si sigues a **Hiro Mashima**, seguro has notado caras muy familiares saltando de
 
 ![Mashima HERO'S uniendo Fairy Tail, Rave Master y Edens Zero](imagenes/13-fairy-tail-mashima-heros.jpg)
 
+## 14. Full Metal Panic! y Amagi Brilliant Park (el guiño de Bonta-kun y Moffle)
+
+Dentro de su propio canon, *Full Metal Panic!* ya tiene una cara escolar oficial: **`Full Metal Panic? Fumoffu`** (2003), el *spin-off* de comedia producido por Kyoto Animation que ocurre entre la primera y la segunda temporada y sigue a Sōsuke y Kaname en la preparatoria Jindai. Pero la conexión que muchos fans confunden con un mismo universo ocurre con **`Amagi Brilliant Park`**, otra obra del mismo autor (**Shōji Gatō**) y del mismo estudio. La mascota del parque, **Moffle**, reutiliza con permiso oficial el diseño de **Bonta-kun** de *Fumoffu*, termina sus frases con *«-fumo»* e incluso el protagonista Seiya Kanie bromea llamándolo una *«infracción de copyright andante»*. No hay confirmación oficial de que compartan exactamente la misma línea temporal, así que funciona como un **homenaje y diseño reciclado oficial** del autor.
+
+![Amagi Brilliant Park, del creador de Full Metal Panic!](imagenes/14-full-metal-panic-amagi.jpg)
+
+## 15. Kaguya-sama: Love Is War y Oshi no Ko (Aka Akasaka)
+
+Dos fenómenos modernos que comparten creador y mundo. Aunque los animes fueron producidos por estudios distintos (lo que evitó algunos cruces directos en pantalla), en el manga de **Aka Akasaka** las pistas son claras: ambas series mencionan el mismo manga ficticio (*Sweet Today*), **Frill Shiranui** (*Oshi no Ko*) y **Koromo Shiranui** (*Kaguya-sama*) son hermanas, y en un capítulo extra de *Oshi no Ko* (90.1) **Kaguya** hace un cameo como fotógrafa de Ruby confirmando que comparte apellido con Shirogane años después de los sucesos de la Academia Shuchiin.
+
+![Oshi no Ko comparte universo en manga con Kaguya-sama](imagenes/15-kaguya-sama-oshi-no-ko.jpg)
+
+## 16. Kimi ga Aruji de Shitsuji ga Ore de y Majikoi! (MinatoSoft)
+
+Si alguna vez viste **`Kimi ga Aruji de Shitsuji ga Ore de`** (*They Are My Noble Masters* / *KimiAru*) y **`Maji de Watashi ni Koishinasai!`** (*Majikoi! - Oh! Samurai Girls*), quizá no notaste que **ambas obras de MinatoSoft comparten exactamente el mismo mundo** (creado por **Takahiro**). Un ejemplo directo es **Momoyo Kawakami** (*Majikoi!*), quien es amiga y rival de **Ageha Kuki** (*KimiAru*).
+
+![Majikoi! comparte el mundo de MinatoSoft con KimiAru](imagenes/16-kimiaru-majikoi.jpg)
+
+## Bonus: el caso de *Princess Lover!* (anime de TV y OVAs para adultos)
+
+Aunque suele confundirse con otros títulos nacidos de novelas visuales como *Fate/stay night*, ***Princess Lover!*** es un caso aparte muy recordado en el fandom. Desarrollado originalmente por **Ricotta** (PC, **27 de junio de 2008**; versión PS2 para todo público el **28 de enero de 2010**), tuvo primero un anime de TV de 12 episodios de **GoHands** (**julio–septiembre de 2009**) y, al año siguiente, una **miniserie de 2 OVAs para adultos** (septiembre–octubre de 2010, estudio Public Enemies, centrada en Sylvia van Hossen). Además, su diseñador de personajes (**Kei Komori**) pasó luego a crear el segundo título de Ricotta, *Walkure Romanze: Shōjo Kishi Monogatari*.
+
+![Opening de Princess Lover!](imagenes/17-princess-lover.jpg)
+
 | Conexión | Tipo de unión | Dato curioso clave |
 | --- | --- | --- |
 | Fire Force / Soul Eater | Canon (precuela) | El final de Fire Force crea el mundo de Soul Eater |
@@ -123,6 +150,11 @@ Si sigues a **Hiro Mashima**, seguro has notado caras muy familiares saltando de
 | Science Adventure | Canon (misma cronología) | Conecta Steins;Gate, Chaos;Head y Robotics;Notes |
 | CLAMP (xxxHOLiC / Tsubasa) | Multiverso canon | Tramas paralelas unidas por Yūko Ichihara |
 | Dragon Ball / Dr. Slump | Canon (mismo planeta) | Arale regresa incluso en Dragon Ball Super |
+| Nasuverso (Fate / Tsukihime) | Multiverso canon | Fate/stay night (2004) nació como eroge 18+ antes de Réalta Nua |
 | Death Parade / Death Note | Cameo / guiño | Homenaje de Madhouse, no secuela oficial |
 | Películas de Makoto Shinkai | Universos paralelos | El clima de 2023 contradice una línea única |
 | Hiro Mashima (Fairy Tail) | Multiverso / crossover | Mashima HERO'S une Rave, Fairy Tail y Edens Zero |
+| Full Metal Panic! / Amagi Brilliant Park | Diseño reciclado / guiño | Moffle hereda el diseño de Bonta-kun y el sufijo «-fumo» |
+| Kaguya-sama / Oshi no Ko | Canon (manga) | Oshi no Ko transcurre años después; cameo de Kaguya |
+| KimiAru / Majikoi! | Canon (mismo mundo) | Obras de MinatoSoft; Momoyo y Ageha Kuki son rivales |
+| Princess Lover! (TV / OVAs) | Bonus novela visual | Anime TV (2009) + 2 OVAs para adultos (2010) de Ricotta |

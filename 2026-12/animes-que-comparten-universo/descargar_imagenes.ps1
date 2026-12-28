@@ -69,6 +69,26 @@ $targets = @(
         Name  = "13-fairy-tail-mashima-heros.jpg"
         Page  = "https://www.animenewsnetwork.com/news/2019-09-11/hiro-mashima-launches-heros-manga-mini-series-in-october/.150973"
         Force = $false
+    },
+    @{
+        Name  = "14-full-metal-panic-amagi.jpg"
+        Page  = "https://www.animenewsnetwork.com/news/2014-08-20/amagi-brilliant-park-anime-1st-promo-streamed/.77792"
+        Force = $false
+    },
+    @{
+        Name  = "15-kaguya-sama-oshi-no-ko.jpg"
+        Page  = "https://www.animenewsnetwork.com/news/2025-03-22/oshi-no-ko-anime-3rd-season-reveals-aqua-visual-video/.222695"
+        Force = $false
+    },
+    @{
+        Name  = "16-kimiaru-majikoi.jpg"
+        Page  = "https://www.youtube.com/watch?v=6WO_tjnUblE"
+        Force = $false
+    },
+    @{
+        Name  = "17-princess-lover.jpg"
+        Page  = "https://www.youtube.com/watch?v=uHs7QtrIcvw"
+        Force = $false
     }
 )
 

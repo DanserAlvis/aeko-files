@@ -33,8 +33,8 @@ git branch -M main
 echo.
 
 echo [3/3] Subiendo esta noticia a GitHub...
-git add "2026-12/animes-que-comparten-universo"
-git commit -m "Especial: 13 universos compartidos del anime"
+git add -A "2026-12/animes-que-comparten-universo"
+git commit -m "Especial: 16 universos compartidos del anime + Princess Lover"
 git push -u origin main
 if errorlevel 1 (
   echo.
