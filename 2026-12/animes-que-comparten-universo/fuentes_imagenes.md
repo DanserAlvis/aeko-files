@@ -1,4 +1,4 @@
-# Fuentes de imágenes — 20 universos compartidos del anime
+# Fuentes de imágenes — 23 universos compartidos del anime
 
 Todas las imágenes se obtienen vía `og:image` oficial o miniatura de tráiler/audio oficial (sin marcas de agua ni textos superpuestos de resúmenes/terceros):
 
@@ -44,3 +44,9 @@ Todas las imágenes se obtienen vía `og:image` oficial o miniatura de tráiler/
     - Fuente: https://www.youtube.com/watch?v=Le80O3zYr0U
 21. `21-black-lagoon-jormungand.jpg` — Black Lagoon & Jormungand (Tráiler oficial `Crunchyroll Store Australia`)
     - Fuente: https://www.youtube.com/watch?v=jubovSaFDec
+22. `22-slayers-lost-universe.jpg` — Slayers & Lost Universe (Opening «Get Along»)
+    - Fuente: https://www.youtube.com/watch?v=rQ53zdQn5bE
+23. `23-tenchi-muyo-geminar.jpg` — Tenchi Muyo! War on Geminar / GXP / Photon / Dual!
+    - Fuente: https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10393
+24. `24-negima-uq-holder.jpg` — Negima! & UQ Holder! (Ken Akamatsu)
+    - Fuente: https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19357

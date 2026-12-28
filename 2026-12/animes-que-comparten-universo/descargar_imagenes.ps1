@@ -109,6 +109,21 @@ $targets = @(
         Name  = "21-black-lagoon-jormungand.jpg"
         Page  = "https://www.youtube.com/watch?v=jubovSaFDec"
         Force = $false
+    },
+    @{
+        Name  = "22-slayers-lost-universe.jpg"
+        Page  = "https://www.youtube.com/watch?v=rQ53zdQn5bE"
+        Force = $false
+    },
+    @{
+        Name  = "23-tenchi-muyo-geminar.jpg"
+        Page  = "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10393"
+        Force = $false
+    },
+    @{
+        Name  = "24-negima-uq-holder.jpg"
+        Page  = "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19357"
+        Force = $false
     }
 )
 

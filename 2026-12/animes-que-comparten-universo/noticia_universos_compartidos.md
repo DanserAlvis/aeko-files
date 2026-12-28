@@ -1,20 +1,20 @@
 ---
-titulo: "20 universos compartidos del anime que conectan series que no esperabas"
-titulo_redes: "De Fire Force y Soul Eater hasta Gunbuster (Gainax Pose), Nadesico, SAO y Black Lagoon: 20 universos del anime"
+titulo: "23 universos compartidos del anime que conectan series que no esperabas"
+titulo_redes: "De Fire Force y Soul Eater hasta Tenchi Muyo!, Negima!, Slayers y Gunbuster: 23 universos del anime"
 fecha: "2026-12-28"
 categoria: "Especial"
 etiquetas:
   - Anime
   - Curiosidades
   - Especiales
-  - Soul Eater
-  - Bleach
+  - Tenchi Muyo
+  - Negima
+  - UQ Holder
+  - Slayers
+  - Lost Universe
   - Gunbuster
-  - Gurren Lagann
-  - Nadesico
-  - Sword Art Online
   - Princess Lover
-descripcion_busqueda: "De Fire Force y Soul Eater hasta Gunbuster (Gainax Pose), Nadesico, SAO y Black Lagoon: 20 universos compartidos del anime."
+descripcion_busqueda: "De Fire Force y Soul Eater hasta Tenchi Muyo!, Negima!, Slayers y Gunbuster: 23 universos compartidos del anime."
 imagen_principal: "01-fire-force-soul-eater.jpg"
 carpeta_imagenes: "imagenes/"
 fuentes:
@@ -34,17 +34,21 @@ fuentes:
   - "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=466"
   - "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3920"
   - "https://www.animenewsnetwork.com/review/martian-successor-nadesico/blu-ray-complete-collection/.114355"
+  - "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10393"
+  - "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19357"
   - "https://www.youtube.com/watch?v=e5XaLsSfoWg"
   - "https://www.youtube.com/watch?v=URDuc5-ml_c"
   - "https://www.youtube.com/watch?v=Le80O3zYr0U"
   - "https://www.youtube.com/watch?v=jubovSaFDec"
+  - "https://www.youtube.com/watch?v=rQ53zdQn5bE"
+  - "https://www.youtube.com/watch?v=m-SLRffszx0"
 ---
 
-# 20 universos compartidos del anime que conectan series que no esperabas
+# 23 universos compartidos del anime que conectan series que no esperabas
 
 **Fecha de publicación:** 28 de diciembre de 2026
 
-A veces creemos que dos animes no tienen nada que ver… hasta que aparece una luna con sonrisa macabra, una pose legendaria con los brazos cruzados o una sucursal secreta en Londres. Reunimos **20 conexiones y universos compartidos del anime** —separando lo que es **canon oficial** de los cameos, los animes dentro de un anime y los cruces especiales— para descubrir cuántas historias viven bajo el mismo techo.
+A veces creemos que dos animes no tienen nada que ver… hasta que aparece una luna con sonrisa macabra, una pose legendaria con los brazos cruzados o una sucursal secreta en Londres. Reunimos **23 conexiones y universos compartidos del anime** —separando lo que es **canon oficial** de los cameos, los animes dentro de un anime y los cruces especiales— para descubrir cuántas historias viven bajo el mismo techo.
 
 ## 1. Fire Force y Soul Eater (el giro más loco de Atsushi Ohkubo)
 
@@ -175,6 +179,28 @@ Dos pesos pesados de la acción armada que compartieron revista en *Sunday GX* y
 
 - Tráiler oficial (*Jormungand* — Crunchyroll Store Australia): https://www.youtube.com/watch?v=jubovSaFDec
 
+## 21. Slayers y Lost Universe (el multiverso de Hajime Kanzaka)
+
+Quien haya visto ***Slayers*** y ***Lost Universe*** quizá notó el aire familiar entre ambas: fueron creadas por **Hajime Kanzaka** y pertenecen oficialmente al mismo multiverso concebido por el autor. Mientras *Slayers* transcurre en el **Mundo Rojo** (dominado por magia y demonios como Shabranigdo), *Lost Universe* se desarrolla en el **Mundo Negro**, otro de los mundos creados por el Señor de las Pesadillas, donde esos poderes equivalentes toman la forma de naves legendarias (*Lost Ships*). De hecho, el anime de 1998 ocupó en TV Tokyo el mismo horario que había dejado *Slayers*.
+
+![Opening Get Along de Slayers](imagenes/22-slayers-lost-universe.jpg)
+
+- Opening «Get Along» (*Slayers*): https://www.youtube.com/watch?v=rQ53zdQn5bE
+
+## 22. El multiverso de Tenchi Muyo!: GXP, War on Geminar, Photon y Dual!
+
+Pocas franquicias de los 90 tienen un árbol de conexiones tan grande como el universo de **Masaki Kajishima**. ***Tenchi Muyo! Ryo-Ohki*** conecta directamente con ***Tenchi Muyo! GXP*** y con el *spin-off* ***Isekai no Seikishi Monogatari*** (*Tenchi Muyo! War on Geminar*, 2009–2010), que ocurre 15 años después de *GXP* y sigue a **Kenshi Masaki**, medio hermano menor de Tenchi (su prólogo oficial se cuenta en el OVA 5 de *Ryo-Ohki*). Además, Kajishima confirmó que el mundo de *Geminar* comparte universo con su obra anterior ***Photon: The Idiot Adventures*** —varios personajes heredan sus apellidos—, y mantiene fuertes paralelos y diseños gemelos con ***Dual! Parallel Trouble Adventure***.
+
+![Tenchi Muyo! War on Geminar](imagenes/23-tenchi-muyo-geminar.jpg)
+
+## 23. Negima! y UQ Holder! (Ken Akamatsu, con guiños a Love Hina)
+
+***UQ Holder!*** (subtitulado *Magister Negi Magi! 2*, manga de **Ken Akamatsu** y anime de 2017 por J.C. Staff) es la secuela directa de ***Mahō Sensei Negima!*** situada décadas después de las batallas del joven mago Negi Springfield. Su protagonista, **Tōta Konoe**, hereda ese legado junto a la inmortal **Evangeline** en una línea temporal donde la magia y la tecnología se fusionan. Como bonus del autor, el «Akamatsu-verso» incluye claros homenajes y guiños a ***Love Hina*** (como el diseño de Shinobu y escenas que evocan la posada Hinata).
+
+![UQ Holder! secuela oficial de Negima!](imagenes/24-negima-uq-holder.jpg)
+
+- Clip oficial (*UQ Holder!* — Sentai): https://www.youtube.com/watch?v=m-SLRffszx0
+
 ## Bonus: el caso de *Princess Lover!* (anime de TV y OVAs para adultos)
 
 Aunque suele confundirse con otros títulos nacidos de novelas visuales como *Fate/stay night*, ***Princess Lover!*** es un caso aparte muy recordado en el fandom. Desarrollado originalmente por **Ricotta** (PC, **27 de junio de 2008**; versión PS2 para todo público el **28 de enero de 2010**), tuvo primero un anime de TV de 12 episodios de **GoHands** (**julio–septiembre de 2009**) y, al año siguiente, una **miniserie de 2 OVAs para adultos** (septiembre–octubre de 2010, estudio Public Enemies, centrada en Sylvia van Hossen). Además, su diseñador de personajes (**Kei Komori**) pasó luego a crear el segundo título de Ricotta, *Walkure Romanze: Shōjo Kishi Monogatari*.
@@ -201,4 +227,7 @@ Aunque suele confundirse con otros títulos nacidos de novelas visuales como *Fa
 | Nadesico / Gekigangar 3 | Anime dentro de anime | Parodia de los 70 con OVA propio (similar a Genshiken / Kujibiki) |
 | Sword Art Online / Accel World | Canon (misma línea) | Accel World cita al NerveGear y AmuSphere años después |
 | Black Lagoon / Jormungand | Crossover oficial | Mini-capítulo Asian Sea Merchants con Revy y Koko |
+| Slayers / Lost Universe | Multiverso canon | Mundo Rojo y Mundo Negro creados por Hajime Kanzaka |
+| Tenchi Muyo! (Ryo-Ohki / GXP / Geminar) | Canon + multiverso | Kenshi Masaki es hermano de Tenchi; lazos con Photon y Dual! |
+| Negima! / UQ Holder! (+ Love Hina) | Canon (secuela) | Décadas tras Negi Springfield; guiños a Love Hina |
 | Princess Lover! (TV / OVAs) | Bonus novela visual | Anime TV (2009) + 2 OVAs para adultos (2010) de Ricotta |
