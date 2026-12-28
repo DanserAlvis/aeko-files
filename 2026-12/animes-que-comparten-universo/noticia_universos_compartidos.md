@@ -1,7 +1,7 @@
 ---
-titulo: "16 universos compartidos del anime que conectan series que no esperabas"
-titulo_redes: "De Fire Force y Soul Eater hasta Kaguya-sama, Majikoi y KimiAru: animes que comparten universo"
-fecha: "2026-12-27"
+titulo: "20 universos compartidos del anime que conectan series que no esperabas"
+titulo_redes: "De Fire Force y Soul Eater hasta Gunbuster (Gainax Pose), Nadesico, SAO y Black Lagoon: 20 universos del anime"
+fecha: "2026-12-28"
 categoria: "Especial"
 etiquetas:
   - Anime
@@ -9,12 +9,12 @@ etiquetas:
   - Especiales
   - Soul Eater
   - Bleach
-  - Fairy Tail
-  - Nana
-  - Steins;Gate
-  - CLAMP
+  - Gunbuster
+  - Gurren Lagann
+  - Nadesico
+  - Sword Art Online
   - Princess Lover
-descripcion_busqueda: "De Fire Force y Soul Eater hasta Kaguya-sama, KimiAru y Majikoi: 16 universos compartidos del anime, más el caso de Princess Lover!."
+descripcion_busqueda: "De Fire Force y Soul Eater hasta Gunbuster (Gainax Pose), Nadesico, SAO y Black Lagoon: 20 universos compartidos del anime."
 imagen_principal: "01-fire-force-soul-eater.jpg"
 carpeta_imagenes: "imagenes/"
 fuentes:
@@ -31,13 +31,20 @@ fuentes:
   - "https://www.animenewsnetwork.com/review/death-parade/.86639"
   - "https://www.youtube.com/watch?v=Q6iK6DjV_iE"
   - "https://www.animenewsnetwork.com/news/2019-09-11/hiro-mashima-launches-heros-manga-mini-series-in-october/.150973"
+  - "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=466"
+  - "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3920"
+  - "https://www.animenewsnetwork.com/review/martian-successor-nadesico/blu-ray-complete-collection/.114355"
+  - "https://www.youtube.com/watch?v=e5XaLsSfoWg"
+  - "https://www.youtube.com/watch?v=URDuc5-ml_c"
+  - "https://www.youtube.com/watch?v=Le80O3zYr0U"
+  - "https://www.youtube.com/watch?v=jubovSaFDec"
 ---
 
-# 16 universos compartidos del anime que conectan series que no esperabas
+# 20 universos compartidos del anime que conectan series que no esperabas
 
-**Fecha de publicación:** 27 de diciembre de 2026
+**Fecha de publicación:** 28 de diciembre de 2026
 
-A veces creemos que dos animes no tienen nada que ver… hasta que aparece una luna con sonrisa macabra, un personaje que cruza de serie o una sucursal secreta en Londres. Reunimos **16 conexiones y universos compartidos del anime** —separando lo que es **canon oficial** de los cameos, diseños reutilizados o cruces especiales— para descubrir cuántas historias viven bajo el mismo techo.
+A veces creemos que dos animes no tienen nada que ver… hasta que aparece una luna con sonrisa macabra, una pose legendaria con los brazos cruzados o una sucursal secreta en Londres. Reunimos **20 conexiones y universos compartidos del anime** —separando lo que es **canon oficial** de los cameos, los animes dentro de un anime y los cruces especiales— para descubrir cuántas historias viven bajo el mismo techo.
 
 ## 1. Fire Force y Soul Eater (el giro más loco de Atsushi Ohkubo)
 
@@ -135,6 +142,39 @@ Si alguna vez viste **`Kimi ga Aruji de Shitsuji ga Ore de`** (*They Are My Nobl
 
 ![Majikoi! comparte el mundo de MinatoSoft con KimiAru](imagenes/16-kimiaru-majikoi.jpg)
 
+## 17. Gunbuster, Diebuster y la legendaria «Gainax Pose» (con Gurren Lagann, Nadia y Evangelion)
+
+En el **canon oficial**, ***Gunbuster*** (*Top o Nerae!*, 1988) y ***Diebuster*** (*Top o Nerae 2!*, 2004–2006) son precuela y secuela directa creadas por Gainax. Pero el legado visual que une a toda una época del estudio es la famosa **Gainax Pose** (*Gaina-dachi*): pararse recto con las piernas abiertas y los brazos cruzados. Aunque su primer precedente viene del manga clásico de *Getter Robo*, fue el **episodio 4 de *Gunbuster*** —acompañado por la épica *«Buster Machine March»* de **Kōhei Tanaka**— el que la volvió inmortal. En el episodio 4 de *Diebuster* el Buster Machine #7 calca exactamente la misma escena y música, y ***Tengen Toppa Gurren Lagann*** la convierte en sello de la casa (episodios 3, 15 y 25).
+
+*Gurren Lagann* también está lleno de guiños directos a sus hermanas mayores: cameos en el **episodio 6** (Nono y Lal'C de *Diebuster*, Reiko Kashiwara de *Gunbuster*, además de *Evangelion* y *Mahoromatic*), el ataque *Super Inazuma Kick* y la silueta del **Arc-Gurren Lagann**. En cuanto al famoso mito del «Gainax-verso» con ***Nadia: The Secret of Blue Water*** y ***Neon Genesis Evangelion***, conviene aclararlo: *Evangelion* nació originalmente como una secuela de *Nadia*, pero al no retener los derechos tuvieron que rehacerlo como obra aparte, por lo que en el anime principal oficial no comparten cronología canon.
+
+![Buster Machine March de Kōhei Tanaka para Gunbuster y Diebuster](imagenes/18-gunbuster-diebuster.jpg)
+
+- Video escena ep. 4 (*Gunbuster Emerges*): https://www.youtube.com/watch?v=e5XaLsSfoWg
+- Audio oficial (*Buster Machine March* — Kōhei Tanaka): https://www.youtube.com/watch?v=URDuc5-ml_c
+
+## 18. Martian Successor Nadesico y Gekigangar 3 (el anime dentro del anime)
+
+Más que un cruce con otras franquicias externas, ***Gekigangar 3*** es uno de los casos más ingeniosos de **anime dentro de un anime**. Creado dentro de ***Martian Successor Nadesico*** (1996) como homenaje y parodia a los super robots de los 70 (especialmente *Getter Robo* y *Mazinger Z*), se volvió tan importante para la tripulación que terminó recibiendo su propio OVA especial, e incluso en el episodio 14 de *Nadesico* ambas historias se cruzan en un juego meta donde los personajes miran el episodio. Un caso hermano igual de recordado es ***Genshiken* y *Kujibiki Unbalance***, donde el anime ficticio favorito del club universitario también saltó a su propia producción real.
+
+![Martian Successor Nadesico y Gekigangar 3](imagenes/19-nadesico-gekigangar.jpg)
+
+## 19. Sword Art Online y Accel World (Reki Kawahara)
+
+Las dos sagas más conocidas de **Reki Kawahara** están unidas en la misma línea temporal tecnológica. ***Accel World*** transcurre unos 15 a 20 años después de los hechos de ***Sword Art Online*** y menciona explícitamente al *NerveGear* y al *AmuSphere* como los antecesores directos del *Neuro Linker*.
+
+![Tráiler oficial de Accel World](imagenes/20-sao-accel-world.jpg)
+
+- Tráiler oficial (*Accel World* — VIZ Media): https://www.youtube.com/watch?v=Le80O3zYr0U
+
+## 20. Black Lagoon y Jormungand (crossover oficial en Sunday GX)
+
+Dos pesos pesados de la acción armada que compartieron revista en *Sunday GX* y llegaron a cruzarse oficialmente en papel. En el capítulo corto de 6 páginas ***Asian Sea Merchants*** (incluido en *Black Lagoon: The Book of Venom*), **Revy** conoce a una joven **Koko Hekmatyar** mientras negocian un envío de armas —y termina gastando su sueldo en extras inesperados.
+
+![Tráiler oficial de Jormungand](imagenes/21-black-lagoon-jormungand.jpg)
+
+- Tráiler oficial (*Jormungand* — Crunchyroll Store Australia): https://www.youtube.com/watch?v=jubovSaFDec
+
 ## Bonus: el caso de *Princess Lover!* (anime de TV y OVAs para adultos)
 
 Aunque suele confundirse con otros títulos nacidos de novelas visuales como *Fate/stay night*, ***Princess Lover!*** es un caso aparte muy recordado en el fandom. Desarrollado originalmente por **Ricotta** (PC, **27 de junio de 2008**; versión PS2 para todo público el **28 de enero de 2010**), tuvo primero un anime de TV de 12 episodios de **GoHands** (**julio–septiembre de 2009**) y, al año siguiente, una **miniserie de 2 OVAs para adultos** (septiembre–octubre de 2010, estudio Public Enemies, centrada en Sylvia van Hossen). Además, su diseñador de personajes (**Kei Komori**) pasó luego a crear el segundo título de Ricotta, *Walkure Romanze: Shōjo Kishi Monogatari*.
@@ -157,4 +197,8 @@ Aunque suele confundirse con otros títulos nacidos de novelas visuales como *Fa
 | Full Metal Panic! / Amagi Brilliant Park | Diseño reciclado / guiño | Moffle hereda el diseño de Bonta-kun y el sufijo «-fumo» |
 | Kaguya-sama / Oshi no Ko | Canon (manga) | Oshi no Ko transcurre años después; cameo de Kaguya |
 | KimiAru / Majikoi! | Canon (mismo mundo) | Obras de MinatoSoft; Momoyo y Ageha Kuki son rivales |
+| Gunbuster / Diebuster (+ Gurren Lagann) | Canon + homenaje | La Gainax Pose y «Buster Machine March» unen sus escenas clave |
+| Nadesico / Gekigangar 3 | Anime dentro de anime | Parodia de los 70 con OVA propio (similar a Genshiken / Kujibiki) |
+| Sword Art Online / Accel World | Canon (misma línea) | Accel World cita al NerveGear y AmuSphere años después |
+| Black Lagoon / Jormungand | Crossover oficial | Mini-capítulo Asian Sea Merchants con Revy y Koko |
 | Princess Lover! (TV / OVAs) | Bonus novela visual | Anime TV (2009) + 2 OVAs para adultos (2010) de Ricotta |

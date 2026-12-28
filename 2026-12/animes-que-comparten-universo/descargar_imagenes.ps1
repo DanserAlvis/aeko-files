@@ -89,6 +89,26 @@ $targets = @(
         Name  = "17-princess-lover.jpg"
         Page  = "https://www.youtube.com/watch?v=uHs7QtrIcvw"
         Force = $false
+    },
+    @{
+        Name  = "18-gunbuster-diebuster.jpg"
+        Page  = "https://www.youtube.com/watch?v=URDuc5-ml_c"
+        Force = $false
+    },
+    @{
+        Name  = "19-nadesico-gekigangar.jpg"
+        Page  = "https://www.animenewsnetwork.com/review/martian-successor-nadesico/blu-ray-complete-collection/.114355"
+        Force = $false
+    },
+    @{
+        Name  = "20-sao-accel-world.jpg"
+        Page  = "https://www.youtube.com/watch?v=Le80O3zYr0U"
+        Force = $false
+    },
+    @{
+        Name  = "21-black-lagoon-jormungand.jpg"
+        Page  = "https://www.youtube.com/watch?v=jubovSaFDec"
+        Force = $false
     }
 )
 

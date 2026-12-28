@@ -1,6 +1,6 @@
-# Fuentes de imágenes — 13 universos compartidos del anime
+# Fuentes de imágenes — 20 universos compartidos del anime
 
-Todas las imágenes se obtienen vía `og:image` oficial o miniatura de tráiler oficial (sin marcas de agua ni textos superpuestos de resúmenes/terceros):
+Todas las imágenes se obtienen vía `og:image` oficial o miniatura de tráiler/audio oficial (sin marcas de agua ni textos superpuestos de resúmenes/terceros):
 
 1. `01-fire-force-soul-eater.jpg` — Fire Force & Soul Eater
    - Fuente: https://animeleko.com/en/fire-force-and-soul-eater-are-the-same-universe/
@@ -28,3 +28,19 @@ Todas las imágenes se obtienen vía `og:image` oficial o miniatura de tráiler 
     - Fuente: https://www.youtube.com/watch?v=Q6iK6DjV_iE
 13. `13-fairy-tail-mashima-heros.jpg` — Hiro Mashima (*Mashima HERO'S* / *Fairy Tail*, *Rave Master*, *Edens Zero*)
     - Fuente: https://www.animenewsnetwork.com/news/2019-09-11/hiro-mashima-launches-heros-manga-mini-series-in-october/.150973
+14. `14-full-metal-panic-amagi.jpg` — Full Metal Panic! & Amagi Brilliant Park
+    - Fuente: https://www.animenewsnetwork.com/news/2014-08-20/amagi-brilliant-park-anime-1st-promo-streamed/.77792
+15. `15-kaguya-sama-oshi-no-ko.jpg` — Kaguya-sama: Love Is War & Oshi no Ko
+    - Fuente: https://www.animenewsnetwork.com/news/2025-03-22/oshi-no-ko-anime-3rd-season-reveals-aqua-visual-video/.222695
+16. `16-kimiaru-majikoi.jpg` — Kimi ga Aruji de Shitsuji ga Ore de & Majikoi! (Tráiler oficial de JAST)
+    - Fuente: https://www.youtube.com/watch?v=6WO_tjnUblE
+17. `17-princess-lover.jpg` — Princess Lover! (Opening sin créditos)
+    - Fuente: https://www.youtube.com/watch?v=uHs7QtrIcvw
+18. `18-gunbuster-diebuster.jpg` — Gunbuster / Diebuster (*Buster Machine March*, canal oficial `Kohei Tanaka - Topic`)
+    - Fuente: https://www.youtube.com/watch?v=URDuc5-ml_c
+19. `19-nadesico-gekigangar.jpg` — Martian Successor Nadesico & Gekigangar 3
+    - Fuente: https://www.animenewsnetwork.com/review/martian-successor-nadesico/blu-ray-complete-collection/.114355
+20. `20-sao-accel-world.jpg` — Sword Art Online & Accel World (Tráiler oficial `vizmedia`)
+    - Fuente: https://www.youtube.com/watch?v=Le80O3zYr0U
+21. `21-black-lagoon-jormungand.jpg` — Black Lagoon & Jormungand (Tráiler oficial `Crunchyroll Store Australia`)
+    - Fuente: https://www.youtube.com/watch?v=jubovSaFDec
