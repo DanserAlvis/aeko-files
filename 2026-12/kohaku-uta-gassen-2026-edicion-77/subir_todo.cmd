@@ -8,7 +8,7 @@ echo   Publicando: kohaku-uta-gassen-2026-edicion-77
 echo ========================================================
 echo.
 
-echo [1/3] Descargando imagenes oficiales...
+echo [1/3] Verificando imagenes (incluye 02-lineup.jpeg y 03-kohaku-2026-ensayos-28dic.webp)...
 powershell -NoProfile -ExecutionPolicy Bypass -File "descargar_imagenes.ps1"
 echo.
 
@@ -32,9 +32,9 @@ if errorlevel 1 (
 git branch -M main
 echo.
 
-echo [3/3] Subiendo esta noticia a GitHub...
-git add "2026-12/kohaku-uta-gassen-2026-edicion-77"
-git commit -m "Noticia: 77a edicion del NHK Kohaku Uta Gassen 2026"
+echo [3/3] Subiendo esta noticia e imagenes actualizadas a GitHub...
+git add -A "2026-12/kohaku-uta-gassen-2026-edicion-77"
+git commit -m "Noticia: Kohaku Uta Gassen 2026 con imagenes actualizadas"
 git push -u origin main
 if errorlevel 1 (
   echo.

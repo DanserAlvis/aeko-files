@@ -4,20 +4,27 @@ if (-not (Test-Path $imgDir)) {
     New-Item -ItemType Directory -Path $imgDir | Out-Null
 }
 
+# Verificar que las 3 imagenes definitivas esten presentes y tengan tamano valido.
+# 02-lineup.jpeg y 03-kohaku-2026-ensayos-28dic.webp son archivos locales personalizados.
+$localFiles = @(
+    "02-lineup.jpeg",
+    "03-kohaku-2026-ensayos-28dic.webp"
+)
+
+foreach ($lf in $localFiles) {
+    $path = Join-Path $imgDir $lf
+    if ((Test-Path $path) -and (Get-Item $path).Length -ge 15000) {
+        $sz = (Get-Item $path).Length
+        Write-Host "  [OK] Imagen local verificada ($sz bytes): $lf" -ForegroundColor Green
+    } else {
+        Write-Host "  [AVISO] No se encontro o es muy pequena: $lf" -ForegroundColor Yellow
+    }
+}
+
 $targets = @(
     @{
         Name  = "01-kohaku-2026-repertorio.jpg"
         Page  = "https://animeanime.jp/article/2026/12/22/105854.html"
-        Force = $false
-    },
-    @{
-        Name  = "02-kohaku-2026-lineup-natalie.jpg"
-        Page  = "https://natalie.mu/music/news/704749"
-        Force = $false
-    },
-    @{
-        Name  = "03-kohaku-2026-ensayos-28dic.jpg"
-        Page  = "https://natalie.mu/music/news/705212"
         Force = $false
     }
 )
