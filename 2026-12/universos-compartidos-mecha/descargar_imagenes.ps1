@@ -133,5 +133,6 @@ Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.p
 Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1170" -OutFile (Join-Path $ImgDir "06-gaogaigar.jpg") | Out-Null
 Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1188" -OutFile (Join-Path $ImgDir "07-byston-well-dunbine.jpg") | Out-Null
 Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1100" -OutFile (Join-Path $ImgDir "08-mazinger-z.jpg") | Out-Null
+Download-OgImage -PageUrl "https://www.animenewsnetwork.com/review/aquarion/myth-of-emotions/anime-series/.223707" -OutFile (Join-Path $ImgDir "10-aquarion-myth-of-emotions.jpg") | Out-Null
 
 Write-Host "Descarga finalizada." -ForegroundColor Cyan

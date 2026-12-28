@@ -11,3 +11,4 @@
 | `07-byston-well-dunbine.jpg` | Anime News Network (`og:image`) | `https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1188` |
 | `08-mazinger-z.jpg` | Anime News Network (`og:image`) | `https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1100` |
 | `09-super-robot-wars-30.jpg` | Bandai Namco Entertainment America (YouTube `maxresdefault.jpg`) | `https://www.youtube.com/watch?v=s6EgAeVGDKw` |
+| `10-aquarion-myth-of-emotions.jpg` | Anime News Network (`og:image`) | `https://www.animenewsnetwork.com/review/aquarion/myth-of-emotions/anime-series/.223707` |

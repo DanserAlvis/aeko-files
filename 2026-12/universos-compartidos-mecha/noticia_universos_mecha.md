@@ -9,6 +9,7 @@ etiquetas:
   - Gundam
   - Macross
   - Robotech
+  - Aquarion
   - Code Geass
   - Especial
   - Cronología
@@ -120,6 +121,12 @@ En la rama clásica de Toei, **Mazinger Z** (1972), **Great Mazinger** (1974) y 
 ## 9. Nota espiritual: Heavy Metal L-Gaim y The Five Star Stories
 
 Aunque legalmente son franquicias separadas, **Heavy Metal L-Gaim** (1984) y **The Five Star Stories** de Mamoru Nagano nacieron de las mismas ideas de diseño y mitología estelar.
+
+## 10. Aquarion: el ciclo de reencarnación de 12.000 años
+
+![Aquarion: Myth of Emotions](imagenes/10-aquarion-myth-of-emotions.jpg)
+
+Creada también por **Shōji Kawamori** (*Macross*), la saga **Aquarion** articula su continuidad en torno a un **ciclo mítico de reencarnaciones cada 12.000 años**: *Genesis of Aquarion* (2005, más los OVAs y película alternativa *Wings of Genesis* de 2007) abre el relato original; ***Aquarion EVOL*** (2012) continúa directamente **12.000 años después** —e incluso reúne a ambos elencos en el OVA crossover *Genesis of Aquarion Love* (2015)—. En contraste, *Aquarion Logos* (2015) funciona como historia independiente, mientras que ***Aquarion: Myth of Emotions*** (enero–marzo de 2025, 12 episodios, Satelight) retoma la premisa de encarnaciones de hace 12.000 años en su arco *Kako Shinwa-hen* con una nueva versión del icónico tema de apertura interpretada por AKINO from bless4 y Yoshiki Fukuyama.
 
 ## Bonus (no canon): Super Robot Wars, el multiverso definitivo
 
