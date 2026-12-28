@@ -14,6 +14,11 @@ $targets = @(
         Name  = "02-nadesico-opening.jpg"
         Page  = "https://www.youtube.com/watch?v=XphjF-fHZkM"
         Force = $false
+    },
+    @{
+        Name  = "03-nadesico-ending.jpg"
+        Page  = "https://www.youtube.com/watch?v=3C0-OioV1Kw"
+        Force = $false
     }
 )
 
