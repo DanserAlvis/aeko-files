@@ -4,10 +4,10 @@
    - Página origen (`og:image`): https://animeanime.jp/article/2026/12/22/105854.html
    - Uso: Portada principal (`og:image` para Facebook) y apartado 1 (*Fecha, horarios y anfitriones*).
 
-2. `02-kohaku-2026-lineup-natalie.jpg`
+2. `02-lineup.jpeg`
    - Página origen (`og:image`): https://natalie.mu/music/news/704749
    - Uso: Apartado 2 (*Ado, YOASOBI, L'Arc-en-Ciel, Pink Lady y Koshi Inaba*).
 
-3. `03-kohaku-2026-ensayos-28dic.jpg`
+3. `03-kohaku-2026-ensayos-28dic.webp`
    - Página origen (`og:image`): https://natalie.mu/music/news/705212
    - Uso: Apartado 4 (*Cierre de gala y ensayos en curso del 28 de diciembre*).

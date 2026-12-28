@@ -28,7 +28,7 @@ Estos son los momentos y canciones confirmadas para los nombres más esperados d
 - **Pink Lady (Equipo Rojo · 5.ª aparición):** el legendario dúo regresa al escenario del Kōhaku para celebrar su **50.º aniversario** con el **«Pink Lady 50th Anniversary Medley»**.
 - **Koshi Inaba (Participación especial · debut en solitario):** el vocalista de B'z debuta en solitario en el programa interpretando **«Touch»**, el icónico opening del anime *Touch*.
 
-Imagen: `imagenes/02-kohaku-2026-lineup-natalie.jpg` (fuente: Music Natalie).
+Imagen: `imagenes/02-lineup.jpeg` (fuente: Music Natalie).
 
 ## 3. El lado anime y gamer del Kōhaku 2026
 
@@ -42,7 +42,7 @@ Esta edición tendrá un peso especialmente fuerte para los fans de la cultura p
 
 El cierre tradicional del **Equipo Rojo** correrá a cargo de **MISIA** (*«Last Dance Anata to ~The Last Dance 2026~»*), mientras que **Mrs. GREEN APPLE** encabezará el cierre del **Equipo Blanco y el gran final** por segundo año consecutivo con su *«Ōmisoka Kōhaku Special Medley 2026»* (*Brand New* y *GOOD DAY*). Además, hoy **28 de diciembre** comenzaron los ensayos oficiales en NHK con artistas debutantes como **=LOVE**.
 
-Imagen: `imagenes/03-kohaku-2026-ensayos-28dic.jpg` (fuente: Music Natalie).
+Imagen: `imagenes/03-kohaku-2026-ensayos-28dic.webp` (fuente: Music Natalie).
 
 ## Resumen rápido
 
