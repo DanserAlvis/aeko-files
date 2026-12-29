@@ -43,10 +43,11 @@ function Save-ValidImage {
 function Download-OgImage {
     param(
         [string]$PageUrl,
-        [string]$FileName
+        [string]$FileName,
+        [switch]$Force
     )
     $OutFile = Join-Path $ImgDir $FileName
-    if ((Test-Path $OutFile) -and ((Get-Item $OutFile).Length -ge 15000)) {
+    if ((-not $Force) -and (Test-Path $OutFile) -and ((Get-Item $OutFile).Length -ge 15000)) {
         Write-Host "[SKIP] $FileName ya existe" -ForegroundColor Cyan
         return $true
     }
@@ -100,16 +101,20 @@ function Download-OgImage {
 }
 
 Write-Host "Descargando imagenes para NEXT GRIDMAN PROJECT..." -ForegroundColor White
-$ok01 = Download-OgImage -PageUrl "https://www.youtube.com/watch?v=q4-IRzvHpuk" -FileName "01-next-gridman-pv-thumb.jpg"
+
+# 1. Portada del anuncio (fuente distinta de Anime Corner)
+$ok01 = Download-OgImage -PageUrl "https://myotakuworld.com/news/gridman-is-back-next-gridman-project-anime-lands-at-trif-studio" -FileName "01-next-gridman-pv-thumb.jpg" -Force
 if (-not $ok01) {
-    $ok01 = Download-OgImage -PageUrl "https://animecorner.me/new-gridman-anime-announced/" -FileName "01-next-gridman-pv-thumb.jpg"
+    $ok01 = Download-OgImage -PageUrl "https://collabo-cafe.com/en/events/collabo/next-gridman-project-anime-2026/" -FileName "01-next-gridman-pv-thumb.jpg" -Force
 }
-$ok02 = Download-OgImage -PageUrl "https://www.animenewsnetwork.com/news/2026-12-28/gridman-universe-announces-next-gridman-project-anime/.245299" -FileName "02-next-gridman-visual.jpg"
-if (-not $ok02) {
-    $ok02 = Download-OgImage -PageUrl "https://animecorner.me/new-gridman-anime-announced/" -FileName "02-next-gridman-visual.jpg"
-}
-$ok03 = Download-OgImage -PageUrl "https://www.crunchyroll.com/es/news/latest/2026/12/28/next-gridman-project-anime-anuncio" -FileName "03-gridman-universe-referencia.jpg"
+
+# 2. Arte conceptual oficial en alta resolución (Anime Corner, 454 KB ya verificado)
+$ok02 = Download-OgImage -PageUrl "https://animecorner.me/new-gridman-anime-announced/" -FileName "02-next-gridman-visual.jpg" -Force
+
+# 3. Referencia distinta de la franquicia: Gridman Universe (2023) / SSSS.GRIDMAN (2018) en ANN Encyclopedia
+$ok03 = Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25050" -FileName "03-gridman-universe-referencia.jpg" -Force
 if (-not $ok03) {
-    $ok03 = Download-OgImage -PageUrl "https://animecorner.me/new-gridman-anime-announced/" -FileName "03-gridman-universe-referencia.jpg"
+    $ok03 = Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20369" -FileName "03-gridman-universe-referencia.jpg" -Force
 }
+
 Write-Host "Proceso finalizado." -ForegroundColor White
