@@ -6,6 +6,7 @@
 
 2. **`02-fafner-dead-aggressor-key-visual.jpg`**
    - Origen: `https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3870`
+   - URL directa de imagen: `https://cdn.animenewsnetwork.com/thumbnails/crop900x350/video/category/626/key_art_fafner_dead_aggressor.jpg`
    - Crédito: Anime News Network Encyclopedia — *Fafner (TV)*.
 
 3. **`03-fafner-shangri-la-angela.jpg`**

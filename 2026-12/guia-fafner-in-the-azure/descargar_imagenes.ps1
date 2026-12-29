@@ -76,10 +76,10 @@ function Download-OgImage {
         }
     }
 
-    # Fallback para fichas de Enciclopedia de Anime News Network (anime.php?id=...)
-    $encycMatches = [regex]::Matches($html, '(?:data-src|src|href)=["'']([^"'']*encyc/[^"'']+\.(?:jpg|jpeg|png|webp))["'']', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+    # Fallback para fichas de Enciclopedia de Anime News Network (encyc/ y video/category/ key_art)
+    $annMatches = [regex]::Matches($html, '(?:data-src|src|href)=["'']([^"'']*(?:encyc/|video/category/)[^"'']+\.(?:jpg|jpeg|png|webp))["'']', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
     $tried = @{}
-    foreach ($em in $encycMatches) {
+    foreach ($em in $annMatches) {
         $rawUrl = [System.Net.WebUtility]::HtmlDecode($em.Groups[1].Value).Trim()
         if ($rawUrl.StartsWith("//")) { $rawUrl = "https:" + $rawUrl }
         elseif ($rawUrl.StartsWith("/")) { $rawUrl = "https://www.animenewsnetwork.com" + $rawUrl }
@@ -100,6 +100,16 @@ function Download-OgImage {
 
 Write-Host "Descargando imagenes para Sokyu no Fafner (Fafner in the Azure)..." -ForegroundColor White
 Download-OgImage -PageUrl "https://www.youtube.com/watch?v=bOSDOGtbB0o" -FileName "01-fafner-behind-the-line-portada.jpg"
-Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3870" -FileName "02-fafner-dead-aggressor-key-visual.jpg"
+
+$Out02 = Join-Path $ImgDir "02-fafner-dead-aggressor-key-visual.jpg"
+if ((Test-Path $Out02) -and ((Get-Item $Out02).Length -ge 15000)) {
+    Write-Host "[SKIP] 02-fafner-dead-aggressor-key-visual.jpg ya existe" -ForegroundColor Cyan
+} else {
+    $ok02 = Save-ValidImage -ImgUrl "https://cdn.animenewsnetwork.com/thumbnails/crop900x350/video/category/626/key_art_fafner_dead_aggressor.jpg" -OutFile $Out02 -RefererUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3870" -MinBytes 15000
+    if (-not $ok02) {
+        Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3870" -FileName "02-fafner-dead-aggressor-key-visual.jpg"
+    }
+}
+
 Download-OgImage -PageUrl "https://www.youtube.com/watch?v=TSJLrHRuZVc" -FileName "03-fafner-shangri-la-angela.jpg"
 Write-Host "Proceso finalizado." -ForegroundColor White
