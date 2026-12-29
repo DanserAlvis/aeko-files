@@ -48,7 +48,7 @@ function Download-OgImage {
     $OutFile = Join-Path $ImgDir $FileName
     if ((Test-Path $OutFile) -and ((Get-Item $OutFile).Length -ge 15000)) {
         Write-Host "[SKIP] $FileName ya existe" -ForegroundColor Cyan
-        return
+        return $true
     }
 
     $html = ""
@@ -57,7 +57,7 @@ function Download-OgImage {
         $html = ($resp.Content -join "`n")
     } catch {
         Write-Host "[ERR] No se pudo abrir $PageUrl" -ForegroundColor Red
-        return
+        return $false
     }
 
     $ogPatterns = @(
@@ -71,13 +71,13 @@ function Download-OgImage {
             $candidate = [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value).Trim()
             if ($candidate.StartsWith("//")) { $candidate = "https:" + $candidate }
             if (Save-ValidImage -ImgUrl $candidate -OutFile $OutFile -RefererUrl $PageUrl -MinBytes 15000) {
-                return
+                return $true
             }
         }
     }
 
-    # Fallback para fichas de Enciclopedia de Anime News Network (encyc/ y video/category/)
-    $annMatches = [regex]::Matches($html, '(?:data-src|src|href)=["'']([^"'']*(?:encyc/|video/category/)[^"'']+\.(?:jpg|jpeg|png|webp))["'']', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+    # Fallback para páginas de Anime News Network (encyc/, video/category/ y cms/news/)
+    $annMatches = [regex]::Matches($html, '(?:data-src|src|href)=["'']([^"'']*(?:encyc/|video/category/|cms/news/)[^"'']+\.(?:jpg|jpeg|png|webp))["'']', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
     $tried = @{}
     foreach ($em in $annMatches) {
         $rawUrl = [System.Net.WebUtility]::HtmlDecode($em.Groups[1].Value).Trim()
@@ -86,20 +86,24 @@ function Download-OgImage {
         if ($tried.ContainsKey($rawUrl)) { continue }
         $tried[$rawUrl] = $true
         if (Save-ValidImage -ImgUrl $rawUrl -OutFile $OutFile -RefererUrl $PageUrl -MinBytes 15000) {
-            return
+            return $true
         }
     }
     foreach ($rawUrl in $tried.Keys) {
         if (Save-ValidImage -ImgUrl $rawUrl -OutFile $OutFile -RefererUrl $PageUrl -MinBytes 8000) {
-            return
+            return $true
         }
     }
 
     Write-Host "[NO OG] $PageUrl" -ForegroundColor Yellow
+    return $false
 }
 
 Write-Host "Descargando imagenes para Chrome Shelled Regios..." -ForegroundColor White
-Download-OgImage -PageUrl "https://www.youtube.com/watch?v=4jRJfT-izHA" -FileName "01-chrome-shelled-regios-portada.jpg"
-Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10243" -FileName "02-chrome-shelled-regios-key-visual.jpg"
-Download-OgImage -PageUrl "https://www.youtube.com/watch?v=QeP5temgw-A" -FileName "03-chrome-shelled-regios-pv-japones.jpg"
+$ok01 = Download-OgImage -PageUrl "https://www.animenewsnetwork.com/news/2008-11-25/chrome-shelled-regios-promo-video-trailer-streamed" -FileName "01-chrome-shelled-regios-portada.jpg"
+if (-not $ok01) {
+    $ok01 = Download-OgImage -PageUrl "https://www.animenewsnetwork.com/review/chrome-shelled-regios-collection1" -FileName "01-chrome-shelled-regios-portada.jpg"
+}
+Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10243" -FileName "02-chrome-shelled-regios-key-visual.jpg" | Out-Null
+Download-OgImage -PageUrl "https://www.youtube.com/watch?v=QeP5temgw-A" -FileName "03-chrome-shelled-regios-pv-japones.jpg" | Out-Null
 Write-Host "Proceso finalizado." -ForegroundColor White
