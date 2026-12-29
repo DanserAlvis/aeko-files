@@ -14,3 +14,8 @@
    - Página origen: https://www.youtube.com/watch?v=Q_qF6EKmf2Q
    - Fallback: https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14902
    - Crédito: Sentai Filmworks / YouTube.
+
+4. **04-nande-koko-ni-sensei-ga.jpg**
+   - Página origen: https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21469
+   - Fallback: https://www.youtube.com/watch?v=_QWBgyL3XMc
+   - Crédito: Anime News Network Encyclopedia / Sentai Filmworks.

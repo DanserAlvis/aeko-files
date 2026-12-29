@@ -112,4 +112,8 @@ $ok03 = Download-OgImage -PageUrl "https://www.youtube.com/watch?v=Q_qF6EKmf2Q" 
 if (-not $ok03) {
     $ok03 = Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14902" -FileName "03-photo-kano-kimikiss.jpg"
 }
+$ok04 = Download-OgImage -PageUrl "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21469" -FileName "04-nande-koko-ni-sensei-ga.jpg"
+if (-not $ok04) {
+    $ok04 = Download-OgImage -PageUrl "https://www.youtube.com/watch?v=_QWBgyL3XMc" -FileName "04-nande-koko-ni-sensei-ga.jpg"
+}
 Write-Host "Proceso finalizado." -ForegroundColor White
