@@ -18,7 +18,12 @@ if not exist ".git" (
 echo.
 echo [3/4] Agregando cambios y haciendo commit...
 git add -A "2026-12/noticia-gundam-battle-operation-2-cierre-offline"
-git commit -m "Agrega noticia: Gundam Battle Operation 2 cierre y version offline"
+git diff --cached --quiet
+if errorlevel 1 (
+    git commit -m "Actualiza noticia: Gundam Battle Operation 2 cierre y version offline"
+) else (
+    echo [INFO] No hay cambios nuevos para commitear.
+)
 
 echo.
 echo [4/4] Subiendo a GitHub...
