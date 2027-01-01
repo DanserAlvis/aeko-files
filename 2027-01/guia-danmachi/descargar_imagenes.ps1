@@ -102,7 +102,7 @@ function Download-OgImage {
         $m = [regex]::Match($html, $p, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
         if ($m.Success) {
             $candidate = [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value.Trim())
-            if ($candidate -notmatch 'encyc/|video/category/|cms/news/') {
+            if ($candidate -notmatch 'encyc/|video/category/|cms/news/|favicon') {
                 $imgUrl = $candidate
                 break
             }
@@ -164,28 +164,27 @@ function Prompt-ManualImageUrl {
     }
 }
 
-Write-Host "Descargando 3 imagenes DISTINTAS para DanMachi..." -ForegroundColor Cyan
+Write-Host "Descargando 3 imagenes DISTINTAS para DanMachi (T6, T5 y T4)..." -ForegroundColor Cyan
 
 $items = @(
     @{
         Name = "01-danmachi-temporada-6-anuncio.jpg"
         Urls = @(
-            "https://www.animetrending.com/news/2026/02/07/danmachi-season-6-has-been-announced",
-            "https://times.abema.tv/en/articles/-/10224850?page=1"
+            "https://animecorner.me/danmachi-season-6-anime-officially-announced/",
+            "https://www.animetrending.com/news/2026/02/07/danmachi-season-6-has-been-announced"
         )
     },
     @{
         Name = "02-danmachi-temporada-5-visual.jpg"
         Urls = @(
-            "https://www.crunchyroll.com/news/latest/2024/8/10/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-season-5-anime-october-4",
             "https://animecorner.me/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-season-5-unveils-new-trailer/"
         )
     },
     @{
         Name = "03-danmachi-temporada-5-trailer.jpg"
         Urls = @(
-            "https://animecorner.me/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-season-5-unveils-new-trailer/",
-            "https://times.abema.tv/en/articles/-/10224850?page=1"
+            "https://animecorner.me/danmachi-season-4-gets-new-visual-trailer-theme-songs-and-july-22-premiere/",
+            "https://animecorner.me/danmachi-season-4-continues-in-january-2023-new-trailer-and-visual-revealed/"
         )
     }
 )
