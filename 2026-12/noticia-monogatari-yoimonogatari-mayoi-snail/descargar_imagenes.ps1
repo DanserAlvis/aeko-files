@@ -9,6 +9,17 @@ if (-not (Test-Path $ImgDir)) {
 }
 
 $UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+$SeenHashes = @{}
+
+function Get-BytesHash {
+    param([byte[]]$Bytes)
+    $sha = [System.Security.Cryptography.SHA256]::Create()
+    try {
+        return ([BitConverter]::ToString($sha.ComputeHash($Bytes)) -replace '-', '')
+    } finally {
+        $sha.Dispose()
+    }
+}
 
 function Test-IsHtmlBytes {
     param([byte[]]$Bytes)
@@ -21,7 +32,13 @@ function Save-BytesIfImage {
     param([byte[]]$Bytes, [string]$OutFile)
     if ($null -eq $Bytes -or $Bytes.Length -lt 5000) { return $false }
     if (Test-IsHtmlBytes -Bytes $Bytes) { return $false }
+    $hash = Get-BytesHash -Bytes $Bytes
+    if ($SeenHashes.ContainsKey($hash)) {
+        Write-Host "[DUP] Imagen duplicada detectada (igual a $($SeenHashes[$hash])), buscando otra..." -ForegroundColor Yellow
+        return $false
+    }
     [System.IO.File]::WriteAllBytes($OutFile, $Bytes)
+    $SeenHashes[$hash] = Split-Path $OutFile -Leaf
     return $true
 }
 
@@ -147,28 +164,28 @@ function Prompt-ManualImageUrl {
     }
 }
 
-Write-Host "Descargando imagenes para Yoimonogatari: Mayoi Snail..." -ForegroundColor Cyan
+Write-Host "Descargando 3 imagenes DISTINTAS para Yoimonogatari: Mayoi Snail..." -ForegroundColor Cyan
 
 $items = @(
     @{
         Name = "01-yoimonogatari-mayoi-snail-teaser.jpg"
         Urls = @(
             "https://animecorner.me/monogatari-series-new-anime-episode-after-karen-ogre/",
-            "https://www.crunchyroll.com/es/news/latest/2026/12/31/monogatari-series-off-monster-season-anime-episodio-yoimonogatari"
+            "https://www.dualshockers.com/missing-anime-kid-whose-parents-never-called-police-comes-to-screen/"
         )
     },
     @{
         Name = "02-monogatari-yoimonogatari-oricon.jpg"
         Urls = @(
-            "https://www.oricon.co.jp/news/2503532/full/",
-            "https://www.monogatari-series.com/news/?id=72025"
+            "https://animecorner.me/monogatari-off-and-monster-season-reveals-new-trailer-and-key-visual/",
+            "https://animecorner.me/monogatari-series-off-monster-season-teases-new-announcement-for-july-3/"
         )
     },
     @{
         Name = "03-wazamonogatari-karen-ogre-crunchyroll.jpg"
         Urls = @(
-            "https://www.crunchyroll.com/es-es/news/announcements/2026/12/31/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-en-crunchyroll",
-            "https://animecorner.me/monogatari-series-new-anime-episode-after-karen-ogre/"
+            "https://animecorner.me/monogatari-returns-december-31-karen-ogre-anime-episode/",
+            "https://animecorner.me/monogatari-reveals-visual-and-release-date-for-wazamonogatari-karen-ogre-new-episode/"
         )
     }
 )
